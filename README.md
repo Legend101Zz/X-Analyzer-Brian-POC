@@ -73,3 +73,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2025-04-25
 - Harden the model trace so the same input no longer produces two different results.
+
+### 2025-04-27
+- Rework the x-axis parser so the slow path is only taken when it is needed.
+- Document the plot so a stale cache cannot outlive its source.
