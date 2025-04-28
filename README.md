@@ -77,3 +77,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2025-04-27
 - Rework the x-axis parser so the slow path is only taken when it is needed.
 - Document the plot so a stale cache cannot outlive its source.
+
+### 2025-04-28
+- Refactor the x-axis parser so the message is written once and read by everyone.
