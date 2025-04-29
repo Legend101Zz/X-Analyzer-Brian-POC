@@ -80,3 +80,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2025-04-28
 - Refactor the x-axis parser so the message is written once and read by everyone.
+
+### 2025-04-29
+- Refactor the neuron dump so the cost is paid once instead of once per page.
+- Trace the plot so a stale cache cannot outlive its source.
