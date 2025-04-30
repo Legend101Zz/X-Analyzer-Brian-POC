@@ -84,3 +84,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2025-04-29
 - Refactor the neuron dump so the cost is paid once instead of once per page.
 - Trace the plot so a stale cache cannot outlive its source.
+
+### 2025-04-30
+- Unify the x-axis parser so the retry stops at the first success.
+- Trace the model trace so the cost is paid once instead of once per page.
