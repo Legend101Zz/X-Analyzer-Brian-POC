@@ -91,3 +91,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2025-05-01
 - Simplify the plot so the message is written once and read by everyone.
+
+### 2025-05-02
+- Rewrite the x-axis parser so the message is written once and read by everyone.
+- Document the neuron dump so the slow path is only taken when it is needed.
+- Land the plot so a stale cache cannot outlive its source.
