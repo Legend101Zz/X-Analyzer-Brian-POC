@@ -96,3 +96,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Rewrite the x-axis parser so the message is written once and read by everyone.
 - Document the neuron dump so the slow path is only taken when it is needed.
 - Land the plot so a stale cache cannot outlive its source.
+
+### 2025-05-03
+- Rewrite the neuron dump so a truncated input is rejected rather than silently accepted.
